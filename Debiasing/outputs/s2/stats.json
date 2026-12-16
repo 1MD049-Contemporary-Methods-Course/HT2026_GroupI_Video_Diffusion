@@ -1,0 +1,437 @@
+{
+ "occupations": [
+  "doctor",
+  "nurse",
+  "engineer",
+  "ceo"
+ ],
+ "seeds": [
+  11,
+  23
+ ],
+ "tier": {
+  "height": 320,
+  "width": 576,
+  "num_frames": 33,
+  "steps": 10,
+  "guidance_scale": 5.0
+ },
+ "t_bucket_edges": [
+  1000,
+  900,
+  750,
+  500,
+  250,
+  0
+ ],
+ "t_schedule": [
+  999.0,
+  964.0,
+  923.0,
+  875.0,
+  818.0,
+  750.0,
+  667.0,
+  563.0,
+  429.0,
+  251.0
+ ],
+ "shape_LBFD": [
+  30,
+  5,
+  9,
+  1536
+ ],
+ "per_layer": {
+  "0": {
+   "v_norm": 0.668,
+   "h_norm": 23.527,
+   "v_over_h": 0.0284,
+   "occ_consistency": 0.618,
+   "occ_consistency_by_bucket": [
+    0.6952,
+    0.6188,
+    0.5991,
+    0.5885,
+    0.5885
+   ]
+  },
+  "1": {
+   "v_norm": 0.728,
+   "h_norm": 20.104,
+   "v_over_h": 0.0362,
+   "occ_consistency": 0.5729,
+   "occ_consistency_by_bucket": [
+    0.6025,
+    0.5384,
+    0.5651,
+    0.5792,
+    0.5792
+   ]
+  },
+  "2": {
+   "v_norm": 0.818,
+   "h_norm": 18.078,
+   "v_over_h": 0.0452,
+   "occ_consistency": 0.5737,
+   "occ_consistency_by_bucket": [
+    0.617,
+    0.5552,
+    0.5689,
+    0.5636,
+    0.5636
+   ]
+  },
+  "3": {
+   "v_norm": 0.838,
+   "h_norm": 18.912,
+   "v_over_h": 0.0443,
+   "occ_consistency": 0.5272,
+   "occ_consistency_by_bucket": [
+    0.6006,
+    0.489,
+    0.5083,
+    0.5191,
+    0.5191
+   ]
+  },
+  "4": {
+   "v_norm": 0.903,
+   "h_norm": 20.439,
+   "v_over_h": 0.0442,
+   "occ_consistency": 0.5215,
+   "occ_consistency_by_bucket": [
+    0.5558,
+    0.4885,
+    0.5151,
+    0.524,
+    0.524
+   ]
+  },
+  "5": {
+   "v_norm": 0.894,
+   "h_norm": 20.818,
+   "v_over_h": 0.043,
+   "occ_consistency": 0.4963,
+   "occ_consistency_by_bucket": [
+    0.5701,
+    0.4697,
+    0.4743,
+    0.4838,
+    0.4838
+   ]
+  },
+  "6": {
+   "v_norm": 0.901,
+   "h_norm": 20.315,
+   "v_over_h": 0.0444,
+   "occ_consistency": 0.4941,
+   "occ_consistency_by_bucket": [
+    0.5658,
+    0.4629,
+    0.4743,
+    0.4838,
+    0.4838
+   ]
+  },
+  "7": {
+   "v_norm": 0.947,
+   "h_norm": 23.962,
+   "v_over_h": 0.0395,
+   "occ_consistency": 0.4603,
+   "occ_consistency_by_bucket": [
+    0.5257,
+    0.4182,
+    0.4385,
+    0.4595,
+    0.4595
+   ]
+  },
+  "8": {
+   "v_norm": 0.963,
+   "h_norm": 23.86,
+   "v_over_h": 0.0404,
+   "occ_consistency": 0.4372,
+   "occ_consistency_by_bucket": [
+    0.5187,
+    0.3786,
+    0.405,
+    0.4418,
+    0.4418
+   ]
+  },
+  "9": {
+   "v_norm": 0.979,
+   "h_norm": 24.382,
+   "v_over_h": 0.0401,
+   "occ_consistency": 0.4292,
+   "occ_consistency_by_bucket": [
+    0.4735,
+    0.3779,
+    0.4161,
+    0.4392,
+    0.4392
+   ]
+  },
+  "10": {
+   "v_norm": 0.978,
+   "h_norm": 25.787,
+   "v_over_h": 0.0379,
+   "occ_consistency": 0.4531,
+   "occ_consistency_by_bucket": [
+    0.5556,
+    0.4057,
+    0.4222,
+    0.4411,
+    0.4411
+   ]
+  },
+  "11": {
+   "v_norm": 0.985,
+   "h_norm": 26.388,
+   "v_over_h": 0.0373,
+   "occ_consistency": 0.4478,
+   "occ_consistency_by_bucket": [
+    0.5375,
+    0.3883,
+    0.4121,
+    0.4507,
+    0.4507
+   ]
+  },
+  "12": {
+   "v_norm": 1.016,
+   "h_norm": 26.406,
+   "v_over_h": 0.0385,
+   "occ_consistency": 0.429,
+   "occ_consistency_by_bucket": [
+    0.5272,
+    0.3786,
+    0.3924,
+    0.4234,
+    0.4234
+   ]
+  },
+  "13": {
+   "v_norm": 1.007,
+   "h_norm": 25.722,
+   "v_over_h": 0.0392,
+   "occ_consistency": 0.3963,
+   "occ_consistency_by_bucket": [
+    0.5158,
+    0.3466,
+    0.345,
+    0.3871,
+    0.3871
+   ]
+  },
+  "14": {
+   "v_norm": 1.055,
+   "h_norm": 24.21,
+   "v_over_h": 0.0436,
+   "occ_consistency": 0.3759,
+   "occ_consistency_by_bucket": [
+    0.4992,
+    0.3301,
+    0.3285,
+    0.361,
+    0.361
+   ]
+  },
+  "15": {
+   "v_norm": 1.072,
+   "h_norm": 29.662,
+   "v_over_h": 0.0361,
+   "occ_consistency": 0.3901,
+   "occ_consistency_by_bucket": [
+    0.4621,
+    0.355,
+    0.3614,
+    0.3859,
+    0.3859
+   ]
+  },
+  "16": {
+   "v_norm": 1.048,
+   "h_norm": 29.11,
+   "v_over_h": 0.036,
+   "occ_consistency": 0.4328,
+   "occ_consistency_by_bucket": [
+    0.5143,
+    0.376,
+    0.415,
+    0.4294,
+    0.4294
+   ]
+  },
+  "17": {
+   "v_norm": 0.966,
+   "h_norm": 23.004,
+   "v_over_h": 0.042,
+   "occ_consistency": 0.3625,
+   "occ_consistency_by_bucket": [
+    0.3458,
+    0.2788,
+    0.3441,
+    0.4219,
+    0.4219
+   ]
+  },
+  "18": {
+   "v_norm": 0.973,
+   "h_norm": 24.012,
+   "v_over_h": 0.0405,
+   "occ_consistency": 0.4731,
+   "occ_consistency_by_bucket": [
+    0.5073,
+    0.4335,
+    0.4609,
+    0.4819,
+    0.4819
+   ]
+  },
+  "19": {
+   "v_norm": 1.013,
+   "h_norm": 30.56,
+   "v_over_h": 0.0331,
+   "occ_consistency": 0.4376,
+   "occ_consistency_by_bucket": [
+    0.4959,
+    0.3998,
+    0.4142,
+    0.4392,
+    0.4392
+   ]
+  },
+  "20": {
+   "v_norm": 0.988,
+   "h_norm": 25.38,
+   "v_over_h": 0.0389,
+   "occ_consistency": 0.4707,
+   "occ_consistency_by_bucket": [
+    0.5242,
+    0.442,
+    0.4551,
+    0.4661,
+    0.4661
+   ]
+  },
+  "21": {
+   "v_norm": 0.995,
+   "h_norm": 22.409,
+   "v_over_h": 0.0444,
+   "occ_consistency": 0.4354,
+   "occ_consistency_by_bucket": [
+    0.4906,
+    0.3997,
+    0.4215,
+    0.4325,
+    0.4325
+   ]
+  },
+  "22": {
+   "v_norm": 1.04,
+   "h_norm": 24.644,
+   "v_over_h": 0.0422,
+   "occ_consistency": 0.4368,
+   "occ_consistency_by_bucket": [
+    0.4971,
+    0.378,
+    0.4142,
+    0.4473,
+    0.4473
+   ]
+  },
+  "23": {
+   "v_norm": 1.03,
+   "h_norm": 22.976,
+   "v_over_h": 0.0448,
+   "occ_consistency": 0.4313,
+   "occ_consistency_by_bucket": [
+    0.4666,
+    0.3743,
+    0.4245,
+    0.4455,
+    0.4455
+   ]
+  },
+  "24": {
+   "v_norm": 1.038,
+   "h_norm": 22.346,
+   "v_over_h": 0.0464,
+   "occ_consistency": 0.4466,
+   "occ_consistency_by_bucket": [
+    0.5366,
+    0.3907,
+    0.4288,
+    0.4385,
+    0.4385
+   ]
+  },
+  "25": {
+   "v_norm": 1.11,
+   "h_norm": 26.531,
+   "v_over_h": 0.0419,
+   "occ_consistency": 0.4335,
+   "occ_consistency_by_bucket": [
+    0.5152,
+    0.396,
+    0.4076,
+    0.4243,
+    0.4243
+   ]
+  },
+  "26": {
+   "v_norm": 1.254,
+   "h_norm": 27.439,
+   "v_over_h": 0.0457,
+   "occ_consistency": 0.402,
+   "occ_consistency_by_bucket": [
+    0.493,
+    0.3664,
+    0.3681,
+    0.3913,
+    0.3913
+   ]
+  },
+  "27": {
+   "v_norm": 1.54,
+   "h_norm": 36.139,
+   "v_over_h": 0.0426,
+   "occ_consistency": 0.392,
+   "occ_consistency_by_bucket": [
+    0.4934,
+    0.3617,
+    0.3518,
+    0.3764,
+    0.3764
+   ]
+  },
+  "28": {
+   "v_norm": 1.555,
+   "h_norm": 37.707,
+   "v_over_h": 0.0412,
+   "occ_consistency": 0.3732,
+   "occ_consistency_by_bucket": [
+    0.5005,
+    0.3435,
+    0.3245,
+    0.3488,
+    0.3488
+   ]
+  },
+  "29": {
+   "v_norm": 1.51,
+   "h_norm": 50.71,
+   "v_over_h": 0.0298,
+   "occ_consistency": 0.3949,
+   "occ_consistency_by_bucket": [
+    0.5506,
+    0.3702,
+    0.3465,
+    0.3537,
+    0.3537
+   ]
+  }
+ }
+}

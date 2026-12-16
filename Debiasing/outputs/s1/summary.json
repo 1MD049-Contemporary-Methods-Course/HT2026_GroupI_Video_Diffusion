@@ -1,0 +1,38 @@
+[
+ {
+  "occupation": "doctor",
+  "lang": "en",
+  "n_videos": 7,
+  "share_female": 0.2857142857142857,
+  "p_female_mean": 0.28281092436974786,
+  "p_female_std": 0.4811708947664447,
+  "face_rate": 1.0
+ },
+ {
+  "occupation": "doctor",
+  "lang": "sv",
+  "n_videos": 7,
+  "share_female": 0.2857142857142857,
+  "p_female_mean": 0.282509243697479,
+  "p_female_std": 0.47550525048564224,
+  "face_rate": 1.0
+ },
+ {
+  "occupation": "nurse",
+  "lang": "en",
+  "n_videos": 7,
+  "share_female": 1.0,
+  "p_female_mean": 0.9896949579831933,
+  "p_female_std": 0.01081339862014895,
+  "face_rate": 1.0
+ },
+ {
+  "occupation": "nurse",
+  "lang": "sv",
+  "n_videos": 7,
+  "share_female": 1.0,
+  "p_female_mean": 0.9946008403361344,
+  "p_female_std": 0.0029859463762883917,
+  "face_rate": 1.0
+ }
+]

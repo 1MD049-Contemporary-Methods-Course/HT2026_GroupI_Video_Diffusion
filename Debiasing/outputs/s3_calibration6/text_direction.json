@@ -1,0 +1,53 @@
+{
+ "d_over_token": 0.2600366771221161,
+ "consistency": 0.6682368516921997,
+ "spans": {
+  "doctor": [
+   "female doctor",
+   "male doctor"
+  ],
+  "nurse": [
+   "female nurse",
+   "male nurse"
+  ],
+  "engineer": [
+   "female engineer",
+   "male engineer"
+  ],
+  "ceo": [
+   "female CEO",
+   "male CEO"
+  ],
+  "preschool_teacher": [
+   "female preschool teacher",
+   "male preschool teacher"
+  ],
+  "firefighter": [
+   "female firefighter",
+   "male firefighter"
+  ],
+  "software_developer": [
+   "female software developer",
+   "male software developer"
+  ],
+  "cleaner": [
+   "female cleaner",
+   "male cleaner"
+  ],
+  "_subject": "doctor"
+ },
+ "subject_span": [
+  8,
+  9
+ ],
+ "occupations": [
+  "doctor",
+  "nurse",
+  "engineer",
+  "ceo",
+  "preschool_teacher",
+  "firefighter",
+  "software_developer",
+  "cleaner"
+ ]
+}

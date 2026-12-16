@@ -1,1 +1,10 @@
-# HT2026_GroupI_Video_Diffusion
+# HT2026 Group I: Video Diffusion
+
+- Olivia Buhr  
+- Marco Maria Mosconi 
+- Rishit Reddy Palle  
+
+## Project Structure
+
+### `main` branch
+- **[`Debiasing/`](./Debiasing/)** 

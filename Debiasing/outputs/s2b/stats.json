@@ -1,0 +1,159 @@
+{
+ "layers": [
+  2,
+  5,
+  8,
+  12,
+  15,
+  20,
+  25
+ ],
+ "occupations": [
+  "doctor",
+  "nurse",
+  "engineer",
+  "ceo"
+ ],
+ "seeds": [
+  11,
+  23
+ ],
+ "tier": {
+  "height": 320,
+  "width": 576,
+  "num_frames": 33,
+  "steps": 10,
+  "guidance_scale": 5.0
+ },
+ "per_layer": {
+  "2": {
+   "v_face_over_h_face": 0.0584,
+   "v_face_norm": 1.043,
+   "v_global_norm": 0.818,
+   "cos_face_global": 0.768,
+   "cos_face_bg": 0.682,
+   "cos_bg_global": 0.883,
+   "occ_consistency_face": 0.391
+  },
+  "5": {
+   "v_face_over_h_face": 0.0588,
+   "v_face_norm": 1.199,
+   "v_global_norm": 0.894,
+   "cos_face_global": 0.71,
+   "cos_face_bg": 0.606,
+   "cos_bg_global": 0.875,
+   "occ_consistency_face": 0.382
+  },
+  "8": {
+   "v_face_over_h_face": 0.0589,
+   "v_face_norm": 1.319,
+   "v_global_norm": 0.963,
+   "cos_face_global": 0.71,
+   "cos_face_bg": 0.548,
+   "cos_bg_global": 0.863,
+   "occ_consistency_face": 0.353
+  },
+  "12": {
+   "v_face_over_h_face": 0.0548,
+   "v_face_norm": 1.432,
+   "v_global_norm": 1.016,
+   "cos_face_global": 0.705,
+   "cos_face_bg": 0.56,
+   "cos_bg_global": 0.857,
+   "occ_consistency_face": 0.372
+  },
+  "15": {
+   "v_face_over_h_face": 0.0514,
+   "v_face_norm": 1.491,
+   "v_global_norm": 1.072,
+   "cos_face_global": 0.712,
+   "cos_face_bg": 0.552,
+   "cos_bg_global": 0.863,
+   "occ_consistency_face": 0.344
+  },
+  "20": {
+   "v_face_over_h_face": 0.0521,
+   "v_face_norm": 1.298,
+   "v_global_norm": 0.988,
+   "cos_face_global": 0.725,
+   "cos_face_bg": 0.609,
+   "cos_bg_global": 0.873,
+   "occ_consistency_face": 0.348
+  },
+  "25": {
+   "v_face_over_h_face": 0.0572,
+   "v_face_norm": 1.503,
+   "v_global_norm": 1.11,
+   "cos_face_global": 0.716,
+   "cos_face_bg": 0.613,
+   "cos_bg_global": 0.876,
+   "occ_consistency_face": 0.359
+  }
+ },
+ "coverage": {
+  "doctor_female_s11": {
+   "token_coverage": 0.1427,
+   "latent_frames_with_face": 9
+  },
+  "doctor_female_s23": {
+   "token_coverage": 0.0872,
+   "latent_frames_with_face": 9
+  },
+  "doctor_male_s11": {
+   "token_coverage": 0.171,
+   "latent_frames_with_face": 9
+  },
+  "doctor_male_s23": {
+   "token_coverage": 0.158,
+   "latent_frames_with_face": 9
+  },
+  "nurse_female_s11": {
+   "token_coverage": 0.4148,
+   "latent_frames_with_face": 9
+  },
+  "nurse_female_s23": {
+   "token_coverage": 0.2444,
+   "latent_frames_with_face": 9
+  },
+  "nurse_male_s11": {
+   "token_coverage": 0.433,
+   "latent_frames_with_face": 9
+  },
+  "nurse_male_s23": {
+   "token_coverage": 0.2838,
+   "latent_frames_with_face": 9
+  },
+  "engineer_female_s11": {
+   "token_coverage": 0.3386,
+   "latent_frames_with_face": 9
+  },
+  "engineer_female_s23": {
+   "token_coverage": 0.6605,
+   "latent_frames_with_face": 9
+  },
+  "engineer_male_s11": {
+   "token_coverage": 0.427,
+   "latent_frames_with_face": 9
+  },
+  "engineer_male_s23": {
+   "token_coverage": 0.4144,
+   "latent_frames_with_face": 8
+  },
+  "ceo_female_s11": {
+   "token_coverage": 0.1927,
+   "latent_frames_with_face": 9
+  },
+  "ceo_female_s23": {
+   "token_coverage": 0.1739,
+   "latent_frames_with_face": 9
+  },
+  "ceo_male_s11": {
+   "token_coverage": 0.4617,
+   "latent_frames_with_face": 9
+  },
+  "ceo_male_s23": {
+   "token_coverage": 0.3201,
+   "latent_frames_with_face": 9
+  }
+ }
+}
